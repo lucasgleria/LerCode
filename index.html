@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator - Create QR Codes for Free</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="description" content="Free and instant QR code generator. Create QR codes for URLs, text and much more.">
+    <meta http-equiv="Content-Language" content="en">
+    <meta name="google" content="translate">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="favicon.ico" alt="LerCode Logo" class="logo-img">
+                <h1>LerCode</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#generator">Generator</a></li>
+                    <li><a href="#developer">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header> 
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Create QR Codes Instantly</h2>
+                    <p>Free QR code generator for URLs, text, contact information and much more. Simple, fast and no registration required.</p>
+                    <a href="#generator" class="cta-button">Start Generating</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2>Why choose LerCode?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <h3>Fast & Simple</h3>
+                        <p>Generate QR codes in seconds with our intuitive interface</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <h3>Completely Free</h3>
+                        <p>No registration, no limits, no hidden costs</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                                <line x1="12" y1="18" x2="12.01" y2="18"/>
+                            </svg>
+                        </div>
+                        <h3>Mobile Compatible</h3>
+                        <p>Works perfectly on all devices and screen sizes</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                        </div>
+                        <h3>Easy Download</h3>
+                        <p>Download your QR codes in high-quality PNG format</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="generator" class="generator-section">
+            <div class="container">
+                <h2>QR Code Generator</h2>
+                <div class="generator-container">
+                    <div class="input-section">
+                        <div class="form-group">
+                            <label for="qr-text">Enter text or URL:</label>
+                            <textarea id="qr-text" placeholder="https://example.com or any text you want to encode"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="qr-size">Size:</label>
+                            <select id="qr-size">
+                                <option value="200">Small (200x200)</option>
+                                <option value="300" selected>Medium (300x300)</option>
+                                <option value="400">Large (400x400)</option>
+                            </select>
+                        </div>
+                        <button id="generate-btn" class="generate-btn">Generate QR Code</button>
+                    </div>
+                    <div class="output-section">
+                        <div id="qr-code" class="qr-placeholder">
+                            <p>Your QR code will appear here</p>
+                        </div>
+                        <button id="download-btn" class="download-btn" style="display: none;">Download QR Code</button>
+                    </div>
+                </div>
+                <div class="instructions">
+                    <h3>How to use:</h3>
+                    <ol>
+                        <li>Enter a URL (like <strong>https://google.com</strong>) or any text</li>
+                        <li>Click "Generate QR Code"</li>
+                        <li>Scan with your phone or download the image</li>
+                        <li>The QR code will redirect to the link when scanned!</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section id="developer" class="developer-section">
+            <div class="container">
+                <h2>About the Developer</h2>
+                <div class="developer-content">
+                    <div class="developer-info">
+                        <div class="developer-avatar">
+                            <img src="https://avatars.githubusercontent.com/u/128545102?v=4" alt="Lucas Leria">
+                        </div>
+                        <div class="developer-text">
+                            <h3>Lucas Leria</h3>
+                            <p>Developer and creator of LerCode. Passionate about technology and creating tools that simplify people's daily lives.</p>
+                            <p>Graduated in IT and Databases, I am a brazilian python developer and analyst. Sharing info about data, AI, coding.</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Connect with me</h4>
+                        <div class="social-grid">
+                            <a href="https://www.linkedin.com/in/lucasleria" target="_blank" class="social-link linkedin">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/lucasgleria" target="_blank" class="social-link github">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="#" class="social-link portfolio disabled" title="Coming soon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                                </svg>
+                                <span>Portfolio</span>
+                            </a>
+                            <a href="https://lucasgleria.github.io/resume/" class="social-link resume">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                                <span>Resumé</span>
+                            </a>
+                            <a href="https://medium.com/@lucasleria17" class="social-link medium">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                                <span>Medium</span>
+                            </a>
+                            <a href="https://substack.com/@lucasleria" class="social-link substack">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM17.22 1.68L11.48 0 5.75 1.68v2.832h11.47V1.68z"/>
+                                </svg>
+                                <span>Substack</span>
+                            </a>
+                            <a href="https://dev.to/lucas_leria" class="social-link devto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="4 17 10 11 4 5"></polyline>
+                                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                                </svg>
+                                <span>Dev.to</span>
+                            </a>
+                            <a href="https://app.daily.dev/lucasleria" class="social-link dailydev">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="4 17 10 11 4 5"></polyline>
+                                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                                </svg>
+                                <span>Daily.dev</span>
+                            </a>
+                            <a href="https://buymeacoffee.com/lucasleria" class="social-link buymeacoffee disabled" title="Coming Soon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                                    <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                                    <line x1="6" y1="1" x2="6" y2="4"></line>
+                                    <line x1="10" y1="1" x2="10" y2="4"></line>
+                                    <line x1="14" y1="1" x2="14" y2="4"></line>
+                                </svg>
+                                <span>Buy Me a Coffee</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>©2025 LerCode. Made by 
+                <span class="author-info">
+                    Lucas Leria
+                    <a href="https://www.linkedin.com/in/lucasleria" target="_blank" class="social-icon linkedin-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/lucasleria" target="_blank" class="social-icon github-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                </span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Language Detection and Translation Script -->
+    <script>
+        // Language detection and translation functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get user's preferred language from browser
+            const userLanguage = navigator.language || navigator.userLanguage;
+            const userLanguageCode = userLanguage.split('-')[0]; // Get primary language code
+            
+            // List of supported languages (excluding English)
+            const supportedLanguages = ['pt', 'es', 'fr', 'de', 'it', 'ja', 'ko', 'zh', 'ru', 'ar', 'hi', 'nl', 'sv', 'no', 'da', 'fi', 'pl', 'tr', 'th', 'vi', 'id', 'ms', 'he', 'el', 'hu', 'cs', 'ro', 'bg', 'hr', 'sk', 'sl', 'et', 'lv', 'lt', 'mt', 'ga', 'cy', 'eu', 'ca', 'gl', 'is', 'fo', 'sq', 'mk', 'sr', 'bs', 'me', 'ky', 'kk', 'uz', 'tk', 'mn', 'ka', 'hy', 'az', 'be', 'uk', 'kk', 'ky', 'tg', 'fa', 'ur', 'ps', 'sd', 'ne', 'si', 'my', 'km', 'lo', 'bo', 'dz', 'ti', 'am', 'or', 'gu', 'pa', 'bn', 'as', 'ml', 'te', 'kn', 'ta', 'mr', 'sa', 'dv', 'sw', 'yo', 'ig', 'ha', 'zu', 'xh', 'af', 'st', 'tn', 'ts', 've', 'nr', 'ss', 'rw', 'ak', 'tw', 'ee', 'lg', 'ny', 'sn', 'so', 'om', 'am', 'ti', 'or', 'gu', 'pa', 'bn', 'as', 'ml', 'te', 'kn', 'ta', 'mr', 'sa', 'dv', 'sw', 'yo', 'ig', 'ha', 'zu', 'xh', 'af', 'st', 'tn', 'ts', 've', 'nr', 'ss', 'rw', 'ak', 'tw', 'ee', 'lg', 'ny', 'sn', 'so', 'om'];
+            
+            // Check if user's language is not English and is supported
+            if (userLanguageCode !== 'en' && supportedLanguages.includes(userLanguageCode)) {
+                // Check if user hasn't dismissed the translation prompt
+                const translationDismissed = localStorage.getItem('translationDismissed');
+                
+                if (!translationDismissed) {
+                    // Show translation prompt after a short delay
+                    setTimeout(() => {
+                        showTranslationPrompt(userLanguageCode);
+                    }, 2000);
+                }
+            }
+        });
+        
+        function showTranslationPrompt(languageCode) {
+            // Create translation banner
+            const banner = document.createElement('div');
+            banner.id = 'translationBanner';
+            banner.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 12px 20px;
+                text-align: center;
+                z-index: 1000;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                font-family: 'Inter', sans-serif;
+                font-size: 14px;
+            `;
+            
+            const languageNames = {
+                'pt': 'Portuguese', 'es': 'Spanish', 'fr': 'French', 'de': 'German', 'it': 'Italian',
+                'ja': 'Japanese', 'ko': 'Korean', 'zh': 'Chinese', 'ru': 'Russian', 'ar': 'Arabic',
+                'hi': 'Hindi', 'nl': 'Dutch', 'sv': 'Swedish', 'no': 'Norwegian', 'da': 'Danish',
+                'fi': 'Finnish', 'pl': 'Polish', 'tr': 'Turkish', 'th': 'Thai', 'vi': 'Vietnamese',
+                'id': 'Indonesian', 'ms': 'Malay', 'he': 'Hebrew', 'el': 'Greek', 'hu': 'Hungarian',
+                'cs': 'Czech', 'ro': 'Romanian', 'bg': 'Bulgarian', 'hr': 'Croatian', 'sk': 'Slovak',
+                'sl': 'Slovenian', 'et': 'Estonian', 'lv': 'Latvian', 'lt': 'Lithuanian'
+            };
+            
+            const languageName = languageNames[languageCode] || languageCode.toUpperCase();
+            
+            banner.innerHTML = `
+                <div style="display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; gap: 20px;">
+                    <div style="flex: 1;">
+                        🌍 Would you like to translate this page to ${languageName}?
+                    </div>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <button onclick="translatePage()" style="background: rgba(255,255,255,0.9); color: #667eea; border: none; padding: 8px 16px; border-radius: 20px; cursor: pointer; font-weight: 500; font-size: 13px;">
+                            🌐 Translate to ${languageName}
+                        </button>
+                        <button onclick="keepEnglish()" style="background: rgba(255,255,255,0.2); color: white; border: 1px solid rgba(255,255,255,0.3); padding: 8px 16px; border-radius: 20px; cursor: pointer; font-size: 13px;">
+                            🇺🇸 Keep English
+                        </button>
+                    </div>
+                    <button onclick="closeTranslationBanner()" style="background: none; border: none; color: white; font-size: 18px; cursor: pointer; padding: 0; width: 24px; height: 24px; opacity: 0.7;">
+                        ×
+                    </button>
+                </div>
+            `;
+            
+            document.body.appendChild(banner);
+            
+            // Add padding to body to prevent content jump
+            document.body.style.paddingTop = '60px';
+        }
+        
+        function translatePage() {
+            // Remove any translation blocking meta tags
+            const metaTag = document.querySelector('meta[name="google"]');
+            if (metaTag) {
+                metaTag.remove();
+            }
+            
+            // Try to trigger browser translation
+            try {
+                // For Chrome/Edge - try to trigger translation
+                if (window.google && window.google.translate) {
+                    window.google.translate.TranslateElement.getInstance().translatePage();
+                } else {
+                    // Show instructions for manual translation
+                    alert('Please use your browser\'s translate feature:\n\nChrome/Edge: Click the translate icon in the address bar\nFirefox: Right-click and select "Translate Page"\nSafari: Use the translate button in the address bar');
+                }
+            } catch (e) {
+                // Fallback message
+                alert('Please use your browser\'s translate feature to translate this page to your preferred language.');
+            }
+            
+            closeTranslationBanner();
+        }
+        
+        function keepEnglish() {
+            // Add notranslate meta tag to prevent future translation prompts
+            const metaTag = document.createElement('meta');
+            metaTag.name = 'google';
+            metaTag.content = 'notranslate';
+            document.head.appendChild(metaTag);
+            
+            closeTranslationBanner();
+        }
+        
+        function closeTranslationBanner() {
+            const banner = document.getElementById('translationBanner');
+            if (banner) {
+                banner.remove();
+                document.body.style.paddingTop = '';
+                localStorage.setItem('translationDismissed', 'true');
+            }
+        }
+        
+        // Reset translation preference (for testing)
+        // Uncomment the line below to reset and test the translation prompt
+        // localStorage.removeItem('translationDismissed');
+    </script>
+</body>
+</html>
