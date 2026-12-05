@@ -244,3 +244,7 @@ Este projeto é distribuído sob a licença MIT, que permite uso comercial, modi
   - [JavaScript MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Documentação JavaScript
   - [Google Fonts](https://fonts.google.com/) - Biblioteca de fontes web
   - [Responsive Design](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design) - Guia de design responsivo
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
