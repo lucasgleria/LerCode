@@ -572,6 +572,10 @@ footer p {
     fill: #ffffff;
 }
 
+.coffee-icon:hover svg {
+    fill: #FFDD00;
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     header .container {
